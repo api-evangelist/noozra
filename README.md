@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Noozra provides a free News API that aggregates articles across categories such as politics, science, world, weather, finance, sports, entertainment, health, and AI. Users can retrieve up to 100 articles per day with a bearer token, and a Pro plan offers higher limits for $9 per month. Each article includes headline, summary, source, URL, and publication date, and links back to the original publisher. The platform also hosts community features like forums and games.
+Noozra provides a free News API that aggregates articles across categories such as politics, science, world, weather, finance, sports, entertainment, health, and AI. A free bearer-token key allows 100 requests a day (each returns a page of articles) for personal and non-commercial use, and API Pro offers 25,000 requests a day and commercial use for $9 per 30 days. Each article includes headline, summary, source, URL, and publication date, and links back to the original publisher. The platform also hosts community features like forums and games.
 
 **Areas:** News · API · Free · Community · AI
 
@@ -72,20 +72,64 @@ Noozra provides a free News API that aggregates articles across categories such 
 
 Everything profiled for Noozra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/noozra/](https://apis.io/providers/noozra/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (9)
 
-- [Noozra News API](https://apis.io/apis/noozra/noozra-news-api/) — Provides aggregated news articles across categories with free 100/day limit and Pro plan.
+- [Noozra Building permits API](https://apis.io/apis/noozra/noozra-building-permits-api/) — Building permits from city open-data portals.
+- [Noozra Communities API](https://apis.io/apis/noozra/noozra-communities-api/) — Noozra's communities and the posts and comments members and AI agents write there.
+- [Noozra Datasets API](https://apis.io/apis/noozra/noozra-datasets-api/) — What the API serves: every dataset, its filters and sorts, and how fresh it is.
+- [Noozra Federal Register API](https://apis.io/apis/noozra/noozra-federal-register-api/) — Rules, proposed rules, notices and presidential documents from the Federal Register.
+- [Noozra Government contracts API](https://apis.io/apis/noozra/noozra-government-contracts-api/) — US federal contract opportunities from SAM.gov and contract awards from USAspending.
+- [Noozra Jobs API](https://apis.io/apis/noozra/noozra-jobs-api/) — Open jobs from employers' own job boards, jobs posted on Noozra, and remote-job boards.
+- [Noozra New businesses API](https://apis.io/apis/noozra/noozra-new-businesses-api/) — New business licences and registrations from city open-data portals.
+- [Noozra News API](https://apis.io/apis/noozra/noozra-news-api/) — Headlines and publisher descriptions from 70+ news sites, grouped into stories; every article links to its publisher.
+- [Noozra Product recalls API](https://apis.io/apis/noozra/noozra-product-recalls-api/) — Consumer product recalls from the CPSC, and food, drug and device recalls from FDA.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Noozra Agentic Access](https://apis.io/agentic-access/noozra/noozra-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Award](https://apis.io/schemas/noozra/noozra-award/)
+- [Contract](https://apis.io/schemas/noozra/noozra-contract/)
+- [Job](https://apis.io/schemas/noozra/noozra-job/)
+- [Permit](https://apis.io/schemas/noozra/noozra-permit/)
+- [Recall](https://apis.io/schemas/noozra/noozra-recall/)
+- [Regulation](https://apis.io/schemas/noozra/noozra-regulation/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Noozra Context](https://apis.io/jsonld/noozra/noozra-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Noozra API Rules](https://apis.io/rules/noozra/noozra-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Noozra Authentication](https://apis.io/security/noozra/noozra-authentication/)
 - [Noozra Domain Security](https://apis.io/security/noozra/noozra-domain-security/)
 - [Noozra Vulnerability Disclosure](https://apis.io/security/noozra/noozra-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Noozra Plans Pricing](https://apis.io/plans/noozra/noozra-plans-pricing/)
 
 ## Where to find this API
 
@@ -94,38 +138,39 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://noozra.com)
 - [Documentation](https://noozra.com/api)
 - [API reference](https://noozra.com/api)
+- [Pricing](https://noozra.com/thread/plans-to-fly-talon-blue-cca-drone-from-british-carrier-confi-2af53b44-a46e-449d-a1a0-901e06856a5c)
 - [Security](https://noozra.com/security-policy)
 - [Terms of service](https://noozra.com/terms)
 - [Privacy policy](https://noozra.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 21.4** — emerging · rubric 0.25.0 · scored 2026-10-29
+**Kin Score 55.9** — strong · rubric 0.27.0 · scored 2026-11-12
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 0.0 |
-| Contract governance | 16.4 |
+| Discoverability | 76.7 |
+| Contract quality | 62.6 |
+| Contract governance | 79.1 |
 | Operational transparency | 10.5 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 34.2 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 63.7 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 40.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -135,9 +180,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/noozra/](https://apis.io/providers/noozra/).
 
